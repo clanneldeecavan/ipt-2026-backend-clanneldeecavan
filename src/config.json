@@ -1,0 +1,18 @@
+{
+    "database": {
+        "host": "153.92.15.31",
+        "port": 3306,
+        "user": "u875409848_2026_1",
+        "password": "s*3o^*xCA",
+        "database": "defaultdb"
+    },
+    "secret": "SUPER_SECRET_KEY",
+    "emailFrom": "cavanclanneldee@gmail.com",
+    "smtpOptions": {
+        "service": "gmail",
+        "auth": {
+            "user": "cavanclanneldee@gmail.com",
+            "pass": "ysth ndgx timn lfhw"
+        }
+    }
+}
